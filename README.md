@@ -1,2 +1,2 @@
-# newclarity.us-website
-Repo for the NewClarity.us Website
+# newclarity.net website
+Repo for the newclarity.net website
