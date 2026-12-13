@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article class="wrap article">
+  <header class="page-head">
+    {{ with .Params.prompt }}<p class="prompt">{{ . }}</p>{{ end }}
+    <h1>{{ .Params.headline | default .Title }}</h1>
+    {{ with .Params.status }}<p class="banner"><span class="banner-label">status:</span> {{ . }}</p>{{ end }}
+    {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
+  </header>
+  <div class="prose">
+    {{ .Content }}
+  </div>
+</article>
+{{ if .Params.cta }}{{ partial "cta.html" . }}{{ end }}
+{{ end }}

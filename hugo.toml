@@ -1,0 +1,51 @@
+baseURL = "https://newclarity.net/"
+locale = "en-US"
+title = "NewClarity"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  description = "NewClarity builds software that tames overload. Built for overload. Tested on ourselves."
+  legalName = "NewClarity Consulting LLC"
+  email = "info@newclarity.net"
+  # Effective date shown on the Privacy Policy and Terms. Set on launch day.
+  policyDate = "[date of launch]"
+
+  # Cloudflare Web Analytics site token. Leave empty to load no beacon.
+  cfAnalyticsToken = ""
+
+  # Loops form ID for "Tell me when the Endless beta opens".
+  # Leave empty and the form shows but explains signup isn't open yet.
+  loopsFormId = ""
+
+  [params.links]
+    github = "https://github.com/newclarity"
+    linkedinCompany = "https://www.linkedin.com/company/2510397/"
+    mikeLinkedin = "https://www.linkedin.com/in/mikeschinkel/"
+    mikeGithub = "https://github.com/mikeschinkel"
+    endlessGithub = "https://github.com/mikeschinkel/endless"
+    tealeavesGithub = "https://github.com/mikeschinkel/go-tealeaves"
+
+[menus]
+  [[menus.main]]
+    name = "products"
+    pageRef = "/products"
+    weight = 10
+  [[menus.main]]
+    name = "endless"
+    pageRef = "/endless"
+    weight = 20
+  [[menus.main]]
+    name = "about"
+    pageRef = "/about"
+    weight = 30
+  [[menus.main]]
+    name = "contact"
+    pageRef = "/contact"
+    weight = 40
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[minify]
+  minifyOutput = true

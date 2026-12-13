@@ -1,0 +1,20 @@
+{{- $id := site.Params.loopsFormId -}}
+{{- $js := resources.Get "js/signup.js" | minify | fingerprint -}}
+<form class="signup" id="beta-signup" novalidate
+  {{- with $id }} action="https://app.loops.so/api/newsletter-form/{{ . }}" data-ready="true"{{ end }}
+  method="post">
+  <h2 class="signup-title">Tell me when the beta opens</h2>
+  <div class="signup-row">
+    <label class="visually-hidden" for="signup-email">Email address</label>
+    <input id="signup-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+    <input type="hidden" name="userGroup" value="endless-beta">
+    <div class="hp" aria-hidden="true">
+      <label for="signup-website">Leave this empty</label>
+      <input id="signup-website" name="website" type="text" tabindex="-1" autocomplete="off">
+    </div>
+    <button class="button" type="submit">notify me</button>
+  </div>
+  <p class="signup-note">We'll email you when the Endless beta opens, plus occasional progress updates. Unsubscribe anytime.</p>
+  <p class="signup-msg" role="status" aria-live="polite"></p>
+</form>
+<script src="{{ $js.RelPermalink }}" defer></script>

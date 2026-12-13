@@ -1,0 +1,18 @@
+# Products shown on Home and Products. Order = display order.
+[[items]]
+  name = "endless"
+  url = "/endless/"
+  internal = true
+  short = "An open-source CLI for running many Claude Code sessions without losing track of any of them."
+  long = "An open-source CLI that uses Claude Code hooks and Git worktrees to run many tasks at once without getting overwhelmed."
+  status = "in development · beta 2027"
+  link = "learn more →"
+
+[[items]]
+  name = "go-tealeaves"
+  url = "https://github.com/mikeschinkel/go-tealeaves"
+  internal = false
+  short = "An open-source Go library of terminal UI components, built on Bubble Tea."
+  long = "An open-source Go library of terminal UI components, built on Bubble Tea."
+  status = "available on github"
+  link = "github.com/mikeschinkel/go-tealeaves →"

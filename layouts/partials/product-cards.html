@@ -1,0 +1,11 @@
+{{- $long := eq .long true }}
+<div class="cards">
+  {{- range hugo.Data.products.items }}
+  <a class="card" href="{{ if .internal }}{{ .url | relURL }}{{ else }}{{ .url }}{{ end }}">
+    <h3 class="card-name">{{ .name }}</h3>
+    <p>{{ if $long }}{{ .long }}{{ else }}{{ .short }}{{ end }}</p>
+    <p class="status">status: {{ .status }}</p>
+    {{- if $long }}<p class="card-link">{{ .link }}</p>{{ end }}
+  </a>
+  {{- end }}
+</div>

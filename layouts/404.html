@@ -1,0 +1,16 @@
+{{ define "main" }}
+<section class="wrap article notfound">
+  <p class="prompt">$ cd /that-page<br><span class="err">no such page</span></p>
+  <h1>That page isn’t here anymore.</h1>
+  <p class="lead">The site was rebuilt in 2026 and the old pages are gone. Try one of these:</p>
+  <ul class="jump">
+    <li><a href="{{ "/" | relURL }}">home</a></li>
+    <li><a href="{{ "/products/" | relURL }}">products</a></li>
+    <li><a href="{{ "/endless/" | relURL }}">endless</a></li>
+    <li><a href="{{ "/contact/" | relURL }}">contact</a></li>
+  </ul>
+</section>
+<script>
+(function(){var p=document.querySelector('.notfound .prompt');if(!p)return;var path=location.pathname.replace(/[<>&"']/g,'');p.firstChild.nodeValue='$ cd '+path;})();
+</script>
+{{ end }}
