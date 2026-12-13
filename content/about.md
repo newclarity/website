@@ -14,6 +14,8 @@ Today NewClarity builds its own software. The theme running through all of it is
 
 NewClarity is one experienced developer, with a strong preference for Go, working with AI tools, mostly Claude Code. That's not a limitation we hide; it's the point. [Endless](/endless/), our open-source CLI, exists because working this way at scale needs better tooling.
 
+Our sweet spot is the terminal. We build command-line tools and terminal UIs (TUIs) in Go: [Endless](/endless/) is a CLI, and [go-tealeaves](https://github.com/mikeschinkel/go-tealeaves) is a library of TUI components we wrote because we got tired of rebuilding the same pieces.
+
 ## The founder
 
 Mike Schinkel has been shipping software for 30+ years. Along the way he trained programmers, founded a mail-order startup that reached #123 on the 1999 Inc 500, ran NewClarity's agency for a decade, and in recent years worked at HPE, SingleStore and Five9. He writes Go, writes on LinkedIn about building software with AI, and is building Endless.
