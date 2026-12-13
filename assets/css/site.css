@@ -6,7 +6,7 @@
 @font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:600;font-display:swap;src:url({{ "fonts/plex-mono-600.woff2" | relURL }}) format("woff2")}
 
 :root{
-  --bg:#0E1116; --surface:#161B22; --line:#262D36;
+  --bg:#0E1116; --surface:#202833; --line:#3B4554;
   --text:#E6E8EB; --body:#C3C8CF; --muted:#A9AFB8; --dim:#8A919B; --prompt:#6B7280;
   --accent:#F2A541; --accent-hover:#FFC27A; --error:#FF8A80;
   --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
