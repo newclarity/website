@@ -7,7 +7,7 @@
 
 :root{
   --bg:#0E1116; --surface:#202833; --line:#3B4554;
-  --text:#E6E8EB; --body:#C3C8CF; --muted:#A9AFB8; --dim:#8A919B; --prompt:#6B7280;
+  --text:#E6E8EB; --heading:#D3D7DD; --body:#C3C8CF; --muted:#A9AFB8; --dim:#8A919B; --prompt:#6B7280;
   --accent:#F2A541; --accent-hover:#FFC27A; --error:#FF8A80;
   --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
@@ -54,7 +54,7 @@ h1{margin:0;font-weight:600;letter-spacing:-0.02em;line-height:1.08;font-size:cl
 /* Home */
 .hero{padding-top:96px;padding-bottom:72px}
 .section{padding-top:24px;padding-bottom:64px}
-.comment{margin:0 0 28px;font-family:var(--mono);font-size:22px;font-weight:600;color:var(--text);letter-spacing:0;line-height:1.3}
+.comment{margin:0 0 28px;font-family:var(--mono);font-size:22px;font-weight:600;color:var(--heading);letter-spacing:0;line-height:1.3}
 .comment-mark{color:var(--accent);font-weight:500}
 .aside{margin:32px 0 0;font-size:15px;color:var(--dim)}
 
@@ -83,7 +83,7 @@ h1{margin:0;font-weight:600;letter-spacing:-0.02em;line-height:1.08;font-size:cl
 .banner{display:inline-block;margin:24px 0 0;padding:10px 16px;border:1px solid var(--line);border-radius:6px;background:var(--surface);font-family:var(--mono);font-size:14px;color:var(--text)}
 .banner-label{color:var(--accent)}
 .prose{max-width:720px;color:var(--body)}
-.prose h2{margin:48px 0 14px;font-family:var(--mono);font-size:22px;font-weight:600;color:var(--text);letter-spacing:0;line-height:1.3}
+.prose h2{margin:48px 0 14px;font-family:var(--mono);font-size:22px;font-weight:600;color:var(--heading);letter-spacing:0;line-height:1.3}
 .prose h2::before{content:"## ";color:var(--accent);font-weight:500}
 .prose > :first-child{margin-top:0}
 .prose p,.prose ul{margin:0 0 16px}
