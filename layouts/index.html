@@ -1,12 +1,12 @@
 {{ define "main" }}
 <section class="hero wrap">
-  <p class="prompt">$ newclarity --about</p>
+  <p class="prompt">$ newclarity</p>
   <h1>{{ .Params.headline }}</h1>
   <p class="subhead">{{ .Params.subhead }}</p>
   <div class="lead">{{ .Content }}</div>
 </section>
 <section class="wrap section" aria-labelledby="building">
-  <h2 class="comment" id="building">// what we're building</h2>
+  <h2 class="comment" id="building"><span class="comment-mark">//</span> what we're building</h2>
   {{ partial "product-cards.html" (dict "long" false) }}
   <p class="aside">{{ .Params.alsoInTheWorks }}</p>
 </section>

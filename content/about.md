@@ -1,6 +1,6 @@
 ---
 title: About
-prompt: $ git log --reverse
+prompt: $ newclarity --about
 headline: A small company with a long history
 cta: true
 ---
