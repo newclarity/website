@@ -16,7 +16,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 
   # Loops form ID for "Tell me when the Endless beta opens".
   # Leave empty and the form shows but explains signup isn't open yet.
-  loopsFormId = ""
+  loopsFormId = "cmxmhjok117gc0k0u5o0vfh58"
 
   [params.links]
     github = "https://github.com/newclarity"

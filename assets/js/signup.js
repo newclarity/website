@@ -7,6 +7,13 @@
   var button = form.querySelector('button');
   var msg = form.querySelector('.signup-msg');
 
+  function store(k, v) {
+    try {
+      if (v === undefined) return localStorage.getItem(k);
+      localStorage.setItem(k, v);
+    } catch (e) { return null; }
+  }
+
   function say(text, kind) {
     msg.textContent = text;
     msg.className = 'signup-msg' + (kind ? ' is-' + kind : '');
@@ -31,8 +38,20 @@
       return;
     }
 
-    var body = 'email=' + encodeURIComponent(value) +
-      '&userGroup=' + encodeURIComponent(form.querySelector('input[name="userGroup"]').value);
+    // Loops' own embed allows one signup per browser per minute; do the same.
+    var KEY = 'loops-form-timestamp';
+    var now = Date.now();
+    var last = Number(store(KEY)) || 0;
+    if (last && now - last < 60000) {
+      say('Too many signups from here just now. Please try again in a minute.', 'error');
+      return;
+    }
+    store(KEY, String(now));
+
+    // Same body Loops' embed sends: userGroup, mailingLists, email.
+    var body = 'userGroup=' + encodeURIComponent(form.querySelector('input[name="userGroup"]').value) +
+      '&mailingLists=' +
+      '&email=' + encodeURIComponent(value);
 
     button.disabled = true;
     say('Sending…');
@@ -52,6 +71,7 @@
         form.reset();
       })
       .catch(function (err) {
+        store(KEY, ''); // a failed try shouldn't lock the form for a minute
         var network = err instanceof TypeError;
         say(network || !err.message ? "We couldn't reach our email service. Please try again, or email info@newclarity.net." : err.message, 'error');
       })
