@@ -28,6 +28,16 @@ Open http://localhost:1313/.
 | `cfAnalyticsToken` | Cloudflare Web Analytics token. Empty: no analytics script loads. |
 | `policyDate` | Effective date on the Privacy Policy and Terms. |
 
-## Deploy
+## Branches and deploy
 
-Every push to `master` builds the site and publishes it to GitHub Pages. In the repo's **Settings → Pages**, set **Source** to **GitHub Actions**.
+Trunk-based, no pull requests. Day-to-day work goes on `dev`, which runs no workflows. When it's ready, merge `dev` into `main` and push: every push to `main` builds the site and publishes it to GitHub Pages (README-only and `docs/` changes skip the deploy).
+
+In the repo's **Settings → Pages**, set **Source** to **GitHub Actions**.
+
+A pre-push hook in `.githooks/` builds the site before every push, so a broken template shows up locally instead of in Actions. Turn it on once per clone:
+
+```sh
+git config core.hooksPath .githooks
+```
+
+`git push --no-verify` skips it once.

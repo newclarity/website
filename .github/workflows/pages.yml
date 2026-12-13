@@ -1,8 +1,16 @@
 name: Deploy site to GitHub Pages
 
+# Day-to-day work goes on the dev branch, which runs no workflows; the
+# pre-push hook in .githooks builds the site locally instead. This workflow
+# runs when dev is merged into main, or when started by hand from the
+# Actions tab. Changes only to the README or docs/ skip it. (Page content is
+# Markdown too, so other .md files still deploy.)
 on:
   push:
-    branches: [master]
+    branches: [ main ]
+    paths-ignore:
+      - 'README.md'
+      - 'docs/**'
   workflow_dispatch:
 
 permissions:
