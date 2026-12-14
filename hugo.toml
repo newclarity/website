@@ -9,10 +9,10 @@ disableKinds = ["taxonomy", "term", "RSS"]
   legalName = "NewClarity Consulting LLC"
   email = "info@newclarity.net"
   # Effective date shown on the Privacy Policy and Terms. Set on launch day.
-  policyDate = "[date of launch]"
+  policyDate = "December 13, 2026"
 
   # Cloudflare Web Analytics site token. Leave empty to load no beacon.
-  cfAnalyticsToken = ""
+  cfAnalyticsToken = "47b843d1f3ae45d18cb88f619aacfef4"
 
   # Loops form ID for "Tell me when the Endless beta opens".
   # Leave empty and the form shows but explains signup isn't open yet.
