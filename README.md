@@ -25,6 +25,7 @@ Open http://localhost:1313/.
 | Param | What it does |
 | --- | --- |
 | `loopsFormId` | Loops form ID for the Endless beta signup. Empty: the form says signup isn't open yet. |
+| `loopsListId` | Loops mailing list ID signups join. Must be a Public list in Loops. Empty: no list. |
 | `cfAnalyticsToken` | Cloudflare Web Analytics token. Empty: no analytics script loads. |
 | `policyDate` | Effective date on the Privacy Policy and Terms. |
 

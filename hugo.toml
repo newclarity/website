@@ -18,6 +18,10 @@ disableKinds = ["taxonomy", "term", "RSS"]
   # Leave empty and the form shows but explains signup isn't open yet.
   loopsFormId = "cmxmhjok117gc0k0u5o0vfh58"
 
+  # Loops mailing list ID that signups join (list must be Public in Loops).
+  # Leave empty to add no list.
+  loopsListId = "cmxmmophp0z7b0k0za2puejbj"
+
   [params.links]
     github = "https://github.com/newclarity"
     linkedinCompany = "https://www.linkedin.com/company/2510397/"

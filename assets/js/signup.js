@@ -50,7 +50,7 @@
 
     // Same body Loops' embed sends: userGroup, mailingLists, email.
     var body = 'userGroup=' + encodeURIComponent(form.querySelector('input[name="userGroup"]').value) +
-      '&mailingLists=' +
+      '&mailingLists=' + encodeURIComponent(form.querySelector('input[name="mailingLists"]').value) +
       '&email=' + encodeURIComponent(value);
 
     button.disabled = true;
